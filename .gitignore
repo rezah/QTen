@@ -1,0 +1,14 @@
+# Build artifacts
+main
+*.o
+*.out
+*.exe
+*.dSYM/
+
+# IDE/editor
+.vscode/
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
